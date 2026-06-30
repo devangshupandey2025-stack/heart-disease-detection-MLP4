@@ -23,8 +23,7 @@ env/
 models/*.pkl
 models/*.joblib
 
-# Output directories
-outputs/
+
 
 # Environment variables
 .env
